@@ -1,0 +1,6 @@
+deploys
+files
+kustomize
+.venv
+.vscode
+.DS_Store
